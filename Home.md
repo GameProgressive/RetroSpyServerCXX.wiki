@@ -12,4 +12,4 @@ Istructions to compile are provided here.
 
 Istructions on setting up a Server are provided here.
 
-An explanation of the architecture is provided here.
+An explanation of the architecture is provided [here](https://github.com/GameProgressive/RetroSpyServer/wiki/Architecture).
