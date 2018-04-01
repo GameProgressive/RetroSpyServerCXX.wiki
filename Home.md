@@ -8,8 +8,8 @@ Currently, Windows and Visual Studio 2008 are only supported platforms.
 
 Feel free to push any project update if you want.
 
-Istructions to compile are provided here.
+Istructions to compile are provided [here](https://github.com/GameProgressive/RetroSpyServer/wiki/Compiling).
 
-Istructions on setting up a Server are provided [here](https://github.com/GameProgressive/RetroSpyServer/wiki/Compiling).
+Istructions on setting up a Server are provided [here](https://github.com/GameProgressive/RetroSpyServer/wiki/Setting-Up).
 
 An explanation of the architecture is provided [here](https://github.com/GameProgressive/RetroSpyServer/wiki/Architecture).
