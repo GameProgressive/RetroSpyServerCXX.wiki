@@ -11,9 +11,10 @@ Here's what we need to do in order to achieve this result:
 None yet.
 
 ## INI Configuration
-Create an INI file in your Server directory called RetroSpy.ini
+Create an INI file in your Server directory called RetroSpy.ini.
 
 Configure a basic ini as following:
+
 `[Database]
 
 Host=Your database host (leave empty if you're using a socket)
