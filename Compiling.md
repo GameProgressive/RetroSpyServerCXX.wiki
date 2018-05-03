@@ -1,6 +1,7 @@
 Requirements:
-- Boost developer package installed (I used prebuilded one for Windows)
-- CMake 3.1 or greater
+- Boost
+- MysqlClient/MySQL Connector C
+- CMake 3.1+
 - Any compiler that works with C++11 (GCC 4.9+, CLang 4.0)
 - Visual Studio 2015+ (Windows only)
 
