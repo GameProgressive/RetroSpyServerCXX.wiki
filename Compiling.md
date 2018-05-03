@@ -1,12 +1,30 @@
-**NOTE:** The only supported build tool is Visual Studio 2008 with Windows. Other build tools will be supported later.
+Requirements:
+- Boost developer package installed (I used prebuilded one for Windows)
+- CMake 3.1 or greater
+- Any compiler that works with C++11 (GCC 4.9+, CLang 4.0)
+- Visual Studio 2015+ (Windows only)
 
-### Visual Studio 2008 + Windows
-Open RetroSpy-Server.sln and build the solution.
+### Terminal
+First, clone the repository:
+`git clone https://github.com/GameProgressive/RetroSpyServer`
+Then, move to the directory:
+`cd RetroSpyServer`
+Now, create a folder where cmake should store the binaries, for example:
+`mkdir _build`
+Move into this directory:
+`cd _build`
+Now, let's generate the projects with cmake:
+`cmake ../`
+Depending on your platform and compiled, build a generic project. Debian uses GNU make with GCC, in this situation it should be typed:
+`make`.
 
-The output files are in bin/
+### Cmake-gui
+Clone the repository.
+Then, set the source directory the place where you've cloned the repository, and set the directory where to build binaries.
+Press Generate, then go into the build directory and, based from your platform and compiler, build a generic project.
+With Visual Studio it should be opened the Solution file and then build the project
+`ALL_BUILD`
 
-### Building specific modules
-You must build libuv, RetroSpyCommon and RetroSpy to start the server without any module.
+You should find the binaries inside bin directory.
 
-Then, select the module you want to build and compile it. It will produce a Dynamic Library.
 
