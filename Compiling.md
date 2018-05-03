@@ -30,8 +30,10 @@ You should find the binaries inside bin directory.
 
 ### Troubleshotting
 **Q**: Boost libraries not found.
+
 **A**: Set "WITH_BOOST" cmake variable to your Boost root path.
 
-**Q**: Cannot find xxx. Legacy MySQL Connector
+**Q**: Cannot find xxx. Legacy MySQL Connector.
+
 **A**: Set "MYSQL_DIR" with your MySQL Connector C directory.
 
