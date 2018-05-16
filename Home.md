@@ -1,11 +1,10 @@
 RetroSpy is a project that aims to create GameSpy services like 2011/2012.
 
 The server is written in C++ with:
-* MySQL Connector C++ (Shipped)
+* Mariadb Connector C (Shipped)
 * libuv (Shipped)
-* Boost (required for MySQL Connector C++)
 
-The server is compatible with any platform that could execute CMake and it's compatible with Boost, MySQL Connector C++ and LibUV.
+The server is compatible with any platform that could execute CMake and it's compatible with MySQL Connector C and LibUV.
 
 Istructions to compile are provided [here](https://github.com/GameProgressive/RetroSpyServer/wiki/Compiling).
 
