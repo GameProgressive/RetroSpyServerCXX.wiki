@@ -44,7 +44,7 @@ BindIP1=The first ip that the negotiation will bind
 [legacystatsprocessor]
 WebDir=gamestats
 [peerchat]
-QueueIP=127.0.0.1
+QueueIP=Your peerchat queue ip or host
 `
 
 If you want a detailed explanation of the INI file, see [here](https://github.com/GameProgressive/RetroSpyServer/wiki/INI-Configuration)
