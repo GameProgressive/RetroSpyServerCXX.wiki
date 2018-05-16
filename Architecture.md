@@ -11,7 +11,7 @@ Each module is a plugin that contains a GameSpy Server (PlayerSpy, QR, Voice2, .
 Each module starts it's own Server and have the ability to interact with the Database using Queries.
 
 
-MySQL Connector C++ is used to interact with the Database.
+MariaDB Connector C is used to interact with the Database.
 
 LibUV is used as Asyncrous Networking API.
 
