@@ -1,6 +1,4 @@
 ### Requirements
-- Boost
-- MysqlClient/MySQL Connector C
 - CMake 3.1+
 - Any compiler that works with C++11 (GCC 4.9+, CLang 4.0)
 - Visual Studio 2015+ (Windows only)
@@ -27,13 +25,4 @@ With Visual Studio it should be opened the Solution file and then build the proj
 `ALL_BUILD`
 
 You should find the binaries inside bin directory.
-
-### Troubleshotting
-**Q**: Boost libraries not found.
-
-**A**: Set "WITH_BOOST" cmake variable to your Boost root path.
-
-**Q**: Cannot find xxx. Legacy MySQL Connector.
-
-**A**: Set "MYSQL_DIR" with your MySQL Connector C directory.
 
