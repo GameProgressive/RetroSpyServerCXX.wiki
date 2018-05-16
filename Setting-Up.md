@@ -8,6 +8,8 @@ Here's what we need to do in order to achieve this result:
 3. Connecting the Game into the Server
 
 ## Database setup
+**WARNING: MySQL is not officialy supported! Please use MariaDB.**
+
 Create a new database for the server, and a user that's able to access it.
 
 ## INI Configuration
