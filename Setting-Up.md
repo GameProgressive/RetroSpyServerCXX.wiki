@@ -12,12 +12,13 @@ Here's what we need to do in order to achieve this result:
 
 Create a new database for the server, and a user that's able to access it.
 
-Then, drop [this](boh) SQL file into your database.
+Then, drop [this](https://github.com/GameProgressive/RetroSpyServer/blob/master/RetroSpy.SQL) SQL file into your database.
 
 ## Module Loading
 Follow [this page](https://github.com/GameProgressive/MasterServer/wiki/INIConfiguration) that explains how to load the modules.
 
 The current modules that could be loaded are:
+
 Module Name | Description
 --- | ---
 PlayerSearch | Gesture Player searching, Nickname searching and Email validation (GPSP)
