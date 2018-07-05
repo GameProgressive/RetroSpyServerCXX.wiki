@@ -45,3 +45,6 @@ In Windows with Visual Studio, you should oepn the Solution file (.sln) and then
 
 ### Last Steps
 Once you have builded the libraries, copy them into MasterServer directory. (The libraries are .dll in Windows and .so in all the other platforms).
+
+
+Now, [Setup](https://github.com/GameProgressive/RetroSpyServer/wiki/Setting-Up) your Server to start using RetroSpy.
