@@ -12,42 +12,18 @@ Here's what we need to do in order to achieve this result:
 
 Create a new database for the server, and a user that's able to access it.
 
-## INI Configuration
-Create an INI file in your Server directory called RetroSpy.ini.
+Then, drop [this](boh) SQL file into your database.
 
-Configure a basic ini as following:
+## Module Loading
+Follow [this page](https://github.com/GameProgressive/MasterServer/wiki/INIConfiguration) that explains how to load the modules.
 
-`[Database]
-Host=Your database host (leave empty if you're using a socket)
-Password=Your password (leave empty if you don't have a password)
-Username=Your username
-Database=Your database name
-Socket=Your socket (leave empty if you are on Windows or you use a host-based connection)
-[Server]
-DefaultIP=Input the ip that the server will bind
-[Modules]
-Load0=playersearch
-Load1=qr
-Load2=keyserver
-Load3=natneg
-Load4=playerchat
-Load5=playerspy
-Load6=serverbrowsing
-Load7=peerchat
-Load8=legacyms
-Load9=legacystats
-Load10=legacystatsprocessor
-[natneg]
-Instances=1
-ProbeIP=The probe ip that will bind
-BindIP1=The first ip that the negotiation will bind
-[legacystatsprocessor]
-WebDir=gamestats
-[peerchat]
-QueueIP=Your peerchat queue ip or host
-`
+The current modules that could be loaded are:
+Module Name | Description
+--- | ---
+PlayerSearch | Gesture Player searching, Nickname searching and Email validation (GPSP)
+PlayerSpy | Gesture Connections between the Server such as Login, New user (GPCM)
 
-If you want a detailed explanation of the INI file, see [here](https://github.com/GameProgressive/RetroSpyServer/wiki/INI-Configuration)
+See [this page](https://github.com/GameProgressive/RetroSpyServer/wiki/INIOptions) if you would like to see the additional options available for the modules.
 
 ## Connecting the Game into the Server
 There are currently 3 methods to connect a game into the Server.
