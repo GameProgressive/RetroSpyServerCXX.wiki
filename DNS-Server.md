@@ -2,6 +2,10 @@ This page will explain how to perform a connection with a DNS Server.
 
 First, you will require a dnsmasq for Linux and [DNSAgent](https://github.com/stackia/DNSAgent) for Windows.
 
+You will have to setup the DNS into your Network configuration.
+
+**NOTE:** It requires NoSSL game patching since the Public key of GameSpy certificate haven't been found yet.
+
 ## DNSMasq
 Edit your /etc/dnsmasq.conf and add this line:
 
