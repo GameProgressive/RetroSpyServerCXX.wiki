@@ -14,6 +14,8 @@ Create a new database for the server, and a user that's able to access it.
 
 Then, drop [this](https://github.com/GameProgressive/RetroSpyServer/blob/master/RetroSpy.SQL) SQL file into your database.
 
+The database contains an administrator user with the email spyguy@gamespy.com and the password 0000.
+
 ## Module Loading
 Follow [this page](https://github.com/GameProgressive/MasterServer/wiki/INIConfiguration) that explains how to load the modules.
 
