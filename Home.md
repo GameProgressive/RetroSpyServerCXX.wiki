@@ -7,5 +7,3 @@ The server is compatible with any system that runs CMake and are compatible with
 Istructions to compile are provided [here](https://github.com/GameProgressive/RetroSpyServer/wiki/Compiling).
 
 Istructions on setting up a Server are provided [here](https://github.com/GameProgressive/RetroSpyServer/wiki/Setting-Up).
-
-An explanation of the architecture is provided [here](https://github.com/GameProgressive/RetroSpyServer/wiki/Architecture).
