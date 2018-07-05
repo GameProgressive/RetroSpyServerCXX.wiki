@@ -4,7 +4,11 @@ First, you will require a dnsmasq for Linux and [DNSAgent](https://github.com/st
 
 You will have to setup the DNS into your Network configuration.
 
-**NOTE:** It requires NoSSL game patching since the Public key of GameSpy certificate haven't been found yet.
+**NOTE:** It requires NoSSL game patching or a custom generated CA that must be trusted into the Client machine
+
+You usually go with custom generated CA and DNS Server for all the OSes that supports custom CA being installed.
+
+For some consoles, like Nintendo one, it MUST require NoSSL Patching or Game Patching.
 
 ## DNSMasq
 Edit your /etc/dnsmasq.conf and add this line:
